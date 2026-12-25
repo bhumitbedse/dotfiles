@@ -1,0 +1,13 @@
+{
+  "extras": [
+    "lazyvim.plugins.extras.ai.copilot",
+    "lazyvim.plugins.extras.lang.java",
+    "lazyvim.plugins.extras.lang.typescript",
+    "rafi.plugins.extras.lang.tmux"
+  ],
+  "install_version": 8,
+  "news": [
+
+  ],
+  "version": 8
+}
